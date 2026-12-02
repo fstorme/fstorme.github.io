@@ -1,0 +1,6 @@
+title: Florent Storme
+description: Personal website of Florent Storme.
+lang: en
+permalink: /posts/:year/:month/:title/
+exclude:
+  - README.md

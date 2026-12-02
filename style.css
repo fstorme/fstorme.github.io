@@ -83,3 +83,24 @@ footer {
   font-family: system-ui, sans-serif;
   font-size: 0.85rem;
 }
+
+.post-list {
+  list-style: none;
+  padding: 0;
+}
+
+.post-list li {
+  display: flex;
+  gap: 1rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.post-date {
+  color: var(--muted);
+  font-family: system-ui, sans-serif;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.post-list .post-date { min-width: 6.5rem; }

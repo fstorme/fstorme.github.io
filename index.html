@@ -1,33 +1,24 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Florent Storme</title>
-  <meta name="description" content="Personal website of Florent Storme.">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header>
-    <div class="container">
-      <a class="site-title" href="index.html">Florent Storme</a>
-      <nav>
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="about.html">About</a>
-      </nav>
-    </div>
-  </header>
+---
+layout: default
+---
+<h1>Hello, I'm Florent.</h1>
+<p class="lead">Welcome to my blog, I hope it'll be dedicated to data science, physics, music, and some philosphy</p>
+<p>
+  You can learn more <a href="{{ '/about.html' | relative_url }}">about me</a>.
+</p>
 
-  <main class="container">
-    <h1>Hello, I'm Florent.</h1>
-    <p class="lead">Welcome to my blog, I hope it'll be dedicated to data science, physics, music, and some philosphy</p>
-    <p>
-      You can learn more <a href="about.html">about me</a>.
-    </p>
-  </main>
-
-  <footer>
-    <div class="container">&copy; 2026 Florent Storme</div>
-  </footer>
-</body>
-</html>
+<section>
+  <h2>Posts</h2>
+  {% if site.posts.size > 0 %}
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li>
+      <span class="post-date">{{ post.date | date: "%-d %b %Y" }}</span>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p>No posts yet.</p>
+  {% endif %}
+</section>
